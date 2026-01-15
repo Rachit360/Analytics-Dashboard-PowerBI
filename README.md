@@ -71,6 +71,5 @@ This project was developed by following the YouTube tutorial:
 ---
 
 ## 📌 Author  
-**Anshu Raj**  
-- GitHub: [anshuraj20](https://github.com/anshuraj20)  
-- LinkedIn: [linkedin.com/in/anshuraj20](https://www.linkedin.com/in/anshuraj20/)  
+**Rachit Trivedi**  
+- GitHub: [rachit360](https://github.com/rachit360)
